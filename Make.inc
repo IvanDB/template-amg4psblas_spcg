@@ -1,1 +1,1 @@
-TARGET=../amg4psblas-1.2
+TARGET=../amg4psblas-maint-1.2
